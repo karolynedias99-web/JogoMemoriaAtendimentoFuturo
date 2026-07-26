@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jogo da Memória - Atendimento do Futuro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TELA DE INÍCIO -->
+    <section id="telaInicial" class="tela ativa">
+
+        <div class="container">
+
+            <h1>🧠 Jogo da Memória</h1>
+
+            <h2>Atendimento do Futuro</h2>
+
+            <p>
+                Encontre os pares e descubra os conceitos
+                que transformam o atendimento.
+            </p>
+
+            <button onclick="abrirAvatar()">
+                Começar
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CRIAÇÃO DO AVATAR -->
+    <section id="telaAvatar" class="tela">
+
+        <div class="container">
+
+            <h2>Crie seu monstrinho</h2>
+
+
+            <!-- PREVIEW DO AVATAR -->
+            <div id="avatarPreview">
+
+   
+
+</div>
+
+
+            <label>
+                Escolha a cor:
+            </label>
+
+            <div class="opcoes">
+
+                <button onclick="mudarCor('azul')">
+                    Azul
+                </button>
+
+                <button onclick="mudarCor('laranja')">
+                    Laranja
+                </button>
+
+                <button onclick="mudarCor('roxo')">
+                    Roxo
+                </button>
+
+                <button onclick="mudarCor('verde')">
+                    Verde
+                </button>
+
+            </div>
+
+
+
+            <label>
+                Escolha o cabelo:
+            </label>
+
+
+            <div class="opcoes">
+
+                <button onclick="mudarCabelo('topete')">
+                    Topete
+                </button>
+
+                <button onclick="mudarCabelo('cacheado')">
+                    Cacheado
+                </button>
+
+                <button onclick="mudarCabelo('longo')">
+                    Longo
+                </button>
+
+                <button onclick="mudarCabelo('nenhum')">
+                    Sem cabelo
+                </button>
+
+            </div>
+
+
+            <input 
+                id="nomeJogador"
+                type="text"
+                placeholder="Digite seu nome"
+            >
+
+
+            <button onclick="iniciarJogo()">
+                Jogar
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- JOGO -->
+    <section id="telaJogo" class="tela">
+
+
+        <header>
+
+            <div>
+
+<img 
+class="miniAvatar"
+id="miniAvatar"
+src="assets/avatar.svg">
+
+<div class="jogador">
+
+    <div id="miniAvatar"></div>
+
+    <span id="nomeExibido"></span>
+
+</div>
+
+            <div>
+                ⏱️
+                <span id="tempo">
+                    00:00
+                </span>
+            </div>
+
+
+            <div>
+                🔄
+                <span id="movimentos">
+                    0
+                </span>
+            </div>
+
+
+        </header>
+
+
+
+        <main id="tabuleiro">
+
+        </main>
+
+
+
+    </section>
+
+
+
+
+
+    <!-- RESULTADO -->
+    <section id="telaFinal" class="tela">
+
+
+        <div class="container">
+
+
+            <h1>
+                🎉 Parabéns!
+            </h1>
+
+
+            <h2 id="resultadoNome"></h2>
+
+
+            <p>
+                Você concluiu o Atendimento do Futuro!
+            </p>
+
+
+            <div id="resultado">
+
+            </div>
+
+
+            <button onclick="reiniciar()">
+                Jogar novamente
+            </button>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
